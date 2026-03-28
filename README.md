@@ -1,5 +1,13 @@
 # 🌟 Microsoft MCP Servers
 
+> ## ⚠️ DISCLAIMER — EXPERIMENTAL / VIBE-CODED
+>
+> **The changes in this fork are purely experimental and vibe-coded for exploration and play.**
+> They are **not production-ready**, **not reviewed**, and **not endorsed** by Microsoft.
+> This was created to experiment with adding Azure Monitor Health Models tooling to the
+> Azure MCP server. Use at your own risk — do not rely on this code for anything serious.
+> For the official, supported version, see [microsoft/mcp](https://github.com/microsoft/mcp).
+
 
 ## 📘 What is MCP?
 
